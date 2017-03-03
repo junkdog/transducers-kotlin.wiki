@@ -1,1 +1,9 @@
-Welcome to the transducers-kotlin wiki!
+## Core
+
+#### map
+#### filter
+#### cat
+#### mapcat
+#### remove
+
+## Experimental
