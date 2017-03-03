@@ -1,9 +1,28 @@
 ## Core
-
+#### cat
+#### distinct
+#### drop
+#### dedupe
+#### dropWhile
 #### map
 #### filter
-#### cat
+#### keep
+#### keepIndexed
 #### mapcat
+#### partitionAll
+#### partitionBy
+#### randomSample
 #### remove
+#### replace
+#### take
+#### takeNth
+#### takeWhile
 
 ## Experimental
+#### collect
+#### count
+#### makePair
+#### pairCat
+#### sort
+#### subduce
+#### sum
