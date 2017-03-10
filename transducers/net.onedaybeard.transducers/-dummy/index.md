@@ -6,12 +6,9 @@
 
 ### Constructors
 
-| Name | Summary |
-|---|---|
 | [&lt;init&gt;](-init-.md) | `Dummy()` |
 
 ### Properties
 
-| Name | Summary |
-|---|---|
 | [field](field.md) | `val field: `[`Field`](http://docs.oracle.com/javase/6/docs/api/java/lang/reflect/Field.html) |
+

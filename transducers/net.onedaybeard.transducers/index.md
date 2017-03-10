@@ -4,8 +4,6 @@
 
 ### Types
 
-| Name | Summary |
-|---|---|
 | [Dummy](-dummy/index.md) | `class Dummy` |
 | [ExperimentalTransducersTest](-experimental-transducers-test/index.md) | `class ExperimentalTransducersTest` |
 | [ReducingFunction](-reducing-function/index.md) | `interface ReducingFunction<R, in T> : `[`StepFunction`](-step-function/index.md)`<R, T>`<br>A complete reducing function. Extends a single reducing step
@@ -26,24 +24,18 @@ mapping, filtering, flattening, etc. logic as desired. |
 
 ### Type Aliases
 
-| Name | Summary |
-|---|---|
 | [Rf](-rf.md) | `typealias Rf<R, A> = `[`ReducingFunction`](-reducing-function/index.md)`<R, A>` |
 | [RfOn](-rf-on.md) | `typealias RfOn<R, A, B> = `[`ReducingFunctionOn`](-reducing-function-on/index.md)`<R, A, B>` |
 | [Xf](-xf.md) | `typealias Xf<A, B> = `[`Transducer`](-transducer/index.md)`<A, B>` |
 
 ### Extensions for External Classes
 
-| Name | Summary |
-|---|---|
 | [kotlin.Function1](kotlin.-function1/index.md) |  |
 | [kotlin.collections.MutableList](kotlin.collections.-mutable-list/index.md) |  |
 | [kotlin.collections.MutableSet](kotlin.collections.-mutable-set/index.md) |  |
 
 ### Functions
 
-| Name | Summary |
-|---|---|
 | [assertCompletionSanity](assert-completion-sanity.md) | `fun <A> assertCompletionSanity(tag: String = "", resettable: Boolean = false): `[`Xf`](-xf.md)`<A, A>` |
 | [assertEquals](assert-equals.md) | `infix fun <T> T.assertEquals(expected: T): <ERROR CLASS>` |
 | [branch](branch.md) | `fun <A, B> branch(test: (B) -> Boolean, xfTrue: `[`Transducer`](-transducer/index.md)`<A, B>, xfFalse: `[`Transducer`](-transducer/index.md)`<A, B>): `[`Transducer`](-transducer/index.md)`<A, B>`<br>Returns a branching transducer, routing each input through
@@ -148,3 +140,4 @@ transducer. Reducing function must implement zero-arity apply that returns initi
 to start reducing process.`fun <R, A, B> transduce(xf: `[`Transducer`](-transducer/index.md)`<A, B>, rf: `[`StepFunction`](-step-function/index.md)`<R, A>, init: R, input: Iterable<B>): R`<br>Reduces input using transformed reducing function. Transforms reducing function by applying
 transducer. Step function is converted to reducing function if necessary. Accepts initial value
 for reducing process as argument.`fun <R, A, B> transduce(xf: `[`Transducer`](-transducer/index.md)`<A, B>, rf: `[`StepFunction`](-step-function/index.md)`<R, A>, init: R, input: Sequence<B>): R`<br>`fun <R, A, B> transduce(xf: `[`Transducer`](-transducer/index.md)`<A, B>, rf: (R, A) -> R, init: R, input: Iterable<B>): R`<br>`fun <R, A, B> transduce(xf: `[`Transducer`](-transducer/index.md)`<A, B>, rf: (R, A) -> R, init: R, input: Sequence<B>): R` |
+

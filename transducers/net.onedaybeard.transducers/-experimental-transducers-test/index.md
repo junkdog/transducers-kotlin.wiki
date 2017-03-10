@@ -6,14 +6,10 @@
 
 ### Constructors
 
-| Name | Summary |
-|---|---|
 | [&lt;init&gt;](-init-.md) | `ExperimentalTransducersTest()` |
 
 ### Functions
 
-| Name | Summary |
-|---|---|
 | [test_branch](test_branch.md) | `fun test_branch(): Unit` |
 | [test_branch_complex](test_branch_complex.md) | `fun test_branch_complex(): Unit` |
 | [test_collect](test_collect.md) | `fun test_collect(): Unit` |
@@ -25,3 +21,4 @@
 | [test_subduce](test_subduce.md) | `fun test_subduce(): Unit` |
 | [test_subduce_cat](test_subduce_cat.md) | `fun test_subduce_cat(): Unit` |
 | [test_sum](test_sum.md) | `fun test_sum(): Unit` |
+

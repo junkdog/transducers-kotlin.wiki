@@ -16,13 +16,10 @@ Conditional transducer, primarily useful for branching transducers.
 
 ### Constructors
 
-| Name | Summary |
-|---|---|
 | [&lt;init&gt;](-init-.md) | `Signal(selector: (B) -> Boolean, xf: `[`Transducer`](../-transducer/index.md)`<A, B>)`<br>Conditional transducer, primarily useful for branching transducers. |
 
 ### Properties
 
-| Name | Summary |
-|---|---|
 | [selector](selector.md) | `val selector: (B) -> Boolean` |
 | [xf](xf.md) | `val xf: `[`Transducer`](../-transducer/index.md)`<A, B>` |
+

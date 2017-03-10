@@ -16,8 +16,6 @@ mapping, filtering, flattening, etc. logic as desired.
 
 ### Functions
 
-| Name | Summary |
-|---|---|
 | [apply](apply.md) | `abstract fun <R> apply(rf: `[`ReducingFunction`](../-reducing-function/index.md)`<R, B>): `[`ReducingFunction`](../-reducing-function/index.md)`<R, C>`<br>Transforms a reducing function of B into a reducing function
 of C. |
 | [comp](comp.md) | `open fun <A> comp(right: Transducer<A, in B>): Transducer<A, C>`<br>Composes a transducer with another transducer, yielding
@@ -25,6 +23,5 @@ a new transducer. |
 
 ### Extension Functions
 
-| Name | Summary |
-|---|---|
 | [plus](../plus.md) | `operator fun <A, B, C> Transducer<B, C>.plus(right: Transducer<A, in B>): Transducer<A, C>` |
+

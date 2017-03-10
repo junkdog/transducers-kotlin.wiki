@@ -6,14 +6,10 @@
 
 ### Constructors
 
-| Name | Summary |
-|---|---|
 | [&lt;init&gt;](-init-.md) | `TransducersTest()` |
 
 ### Functions
 
-| Name | Summary |
-|---|---|
 | [testCat](test-cat.md) | `fun testCat(): Unit` |
 | [testComp](test-comp.md) | `fun testComp(): Unit` |
 | [testDedupe](test-dedupe.md) | `fun testDedupe(): Unit` |
@@ -35,8 +31,7 @@
 
 ### Companion Object Properties
 
-| Name | Summary |
-|---|---|
 | [addInt](add-int.md) | `val addInt: `[`StepFunction`](../-step-function/index.md)`<MutableList<Int>, Int>` |
 | [addString](add-string.md) | `val addString: `[`StepFunction`](../-step-function/index.md)`<MutableList<String>, String>` |
 | [stringify](stringify.md) | `val stringify: `[`Transducer`](../-transducer/index.md)`<String, Long>` |
+

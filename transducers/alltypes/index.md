@@ -2,8 +2,6 @@
 
 ### All Types
 
-| Name | Summary |
-|---|---|
 | [net.onedaybeard.transducers.Dummy](../net.onedaybeard.transducers/-dummy/index.md) |  |
 | [net.onedaybeard.transducers.ExperimentalTransducersTest](../net.onedaybeard.transducers/-experimental-transducers-test/index.md) |  |
 | [kotlin.Function1](../net.onedaybeard.transducers/kotlin.-function1/index.md) (extensions in package net.onedaybeard.transducers) |  |
@@ -27,3 +25,4 @@ reducing function of another (possibly the same) type, applying
 mapping, filtering, flattening, etc. logic as desired. |
 | [net.onedaybeard.transducers.TransducersTest](../net.onedaybeard.transducers/-transducers-test/index.md) |  |
 | [net.onedaybeard.transducers.Xf](../net.onedaybeard.transducers/-xf.md) |  |
+
